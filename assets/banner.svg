@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17110e"/>
+      <stop offset="50%" stop-color="#110d0b"/>
+      <stop offset="100%" stop-color="#1f140f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="18%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#d46932" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#d46932" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hazard" width="24" height="24" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <rect width="12" height="24" fill="#8a4320"/>
+      <rect x="12" width="12" height="24" fill="#1a120d"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <rect width="1200" height="280" fill="url(#glow)"/>
+  <rect width="1200" height="6" fill="url(#hazard)"/>
+  <rect y="274" width="1200" height="6" fill="url(#hazard)"/>
+  <rect x="1" y="1" width="1198" height="278" fill="none" stroke="#4a3327" stroke-width="2"/>
+
+  <!-- Emblem -->
+  <g transform="translate(150, 140)">
+    <polygon points="0,-74 64,-37 64,37 0,74 -64,37 -64,-37" fill="#1a120d" stroke="#d46932" stroke-width="6"/>
+    <circle r="44" fill="none" stroke="#d46932" stroke-width="4" stroke-dasharray="12 8"/>
+    <circle r="11" fill="#d46932"/>
+    <path d="M 0,-16 L -14,-40 A 42,42 0 0,1 14,-40 Z" fill="#d46932"/>
+    <path d="M 14,8 L 41,24 A 42,42 0 0,1 27,48 L 6,24 Z" fill="#d46932" transform="rotate(10)"/>
+    <path d="M -14,8 L -41,24 A 42,42 0 0,0 -27,48 L -6,24 Z" fill="#d46932" transform="rotate(-10)"/>
+  </g>
+
+  <!-- Title -->
+  <text x="255" y="128" fill="#e8ddd0" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="2">S.T.A.L.K.E.R. 2</text>
+  <text x="255" y="182" fill="#d46932" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="4">MOD MANAGER  v2.0</text>
+  <text x="255" y="220" fill="#ad9a8a" font-family="Segoe UI, Arial, sans-serif" font-size="18" letter-spacing="1">Rust · Tauri v2 · Svelte 5 · Offline Desktop Manager</text>
+</svg>
